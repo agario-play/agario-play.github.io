@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-labelledby="tvf dvf">
+  <title id="tvf">16-Cell Cap Virus Farming Diagram</title>
+  <desc id="dvf">Comparison between hitting a virus with 1 cell (exploding) versus hitting a virus at the 16-cell cap (+100 safe mass).</desc>
+  <rect width="900" height="340" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Left: Below 16 cells -->
+  <rect x="24" y="24" width="414" height="292" rx="12" fill="#111827" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="231" y="58" fill="#f87171" font-family="system-ui, sans-serif" font-size="17" font-weight="800" text-anchor="middle">&lt; 16 CELLS: VIRUS POPS YOU</text>
+  <circle cx="145" cy="175" r="56" fill="#7e22ce" stroke="#d8b4fe" stroke-width="3"/>
+  <text x="145" y="180" fill="#fff" font-family="monospace" font-size="15" font-weight="700" text-anchor="middle">800</text>
+  <text x="225" y="182" fill="#f87171" font-family="system-ui, sans-serif" font-size="26" font-weight="900" text-anchor="middle">→</text>
+  <circle cx="290" cy="145" r="18" fill="#7e22ce"/>
+  <circle cx="335" cy="135" r="14" fill="#7e22ce"/>
+  <circle cx="365" cy="175" r="16" fill="#7e22ce"/>
+  <circle cx="315" cy="195" r="24" fill="#7e22ce"/>
+  <circle cx="280" cy="215" r="14" fill="#7e22ce"/>
+  <circle cx="360" cy="215" r="13" fill="#7e22ce"/>
+  <text x="231" y="274" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">Splits uncontrollably into small vulnerable cells.</text>
+
+  <!-- Right: At 16 cells -->
+  <rect x="462" y="24" width="414" height="292" rx="12" fill="#111827" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="669" y="58" fill="#4ade80" font-family="system-ui, sans-serif" font-size="17" font-weight="800" text-anchor="middle">AT 16 CELLS: SAFE +100 MASS</text>
+  <!-- 16-cell cluster -->
+  <circle cx="565" cy="175" r="42" fill="#0891b2" stroke="#67e8f9" stroke-width="3"/>
+  <circle cx="520" cy="130" r="11" fill="#0891b2"/><circle cx="550" cy="118" r="11" fill="#0891b2"/>
+  <circle cx="585" cy="118" r="11" fill="#0891b2"/><circle cx="615" cy="135" r="11" fill="#0891b2"/>
+  <circle cx="515" cy="162" r="11" fill="#0891b2"/><circle cx="515" cy="192" r="11" fill="#0891b2"/>
+  <circle cx="530" cy="220" r="11" fill="#0891b2"/><circle cx="562" cy="230" r="11" fill="#0891b2"/>
+  <circle cx="595" cy="225" r="11" fill="#0891b2"/><circle cx="618" cy="202" r="11" fill="#0891b2"/>
+  <circle cx="622" cy="168" r="11" fill="#0891b2"/><circle cx="502" cy="145" r="9" fill="#0891b2"/>
+  <circle cx="502" cy="208" r="9" fill="#0891b2"/><circle cx="540" cy="240" r="9" fill="#0891b2"/>
+  <circle cx="610" cy="238" r="9" fill="#0891b2"/>
+  <text x="565" y="180" fill="#fff" font-family="monospace" font-size="13" font-weight="800" text-anchor="middle">MAIN</text>
+
+  <text x="678" y="182" fill="#4ade80" font-family="system-ui, sans-serif" font-size="24" font-weight="900" text-anchor="middle">+100</text>
+  <circle cx="775" cy="175" r="34" fill="#22c55e" stroke="#86efac" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="775" y="180" fill="#052e16" font-family="monospace" font-size="13" font-weight="900" text-anchor="middle">VIRUS</text>
+  <text x="669" y="274" fill="#4ade80" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Already at 16-cell cap — eats viruses with zero pop!</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t-lb d-lb">
+  <title id="t-lb">Agar.io #1 Leaderboard Strategy Illustration</title>
+  <desc id="d-lb">A massive gold-rimmed #1 cell dominating the Agar.io arena alongside a translucent top-5 leaderboard panel.</desc>
+  <defs>
+    <pattern id="grid-l" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="gold-cell" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="65%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </radialGradient>
+    <filter id="glow-gold" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="#0b1120"/>
+  <rect width="1200" height="630" fill="url(#grid-l)"/>
+
+  <!-- Giant #1 Cell -->
+  <circle cx="420" cy="340" r="175" fill="url(#gold-cell)" stroke="#fef08a" stroke-width="8" filter="url(#glow-gold)"/>
+  <!-- Crown icon -->
+  <polygon points="370,248 386,282 420,256 454,282 470,248 462,298 378,298" fill="#1e293b"/>
+  <text x="420" y="352" fill="#0f172a" font-family="system-ui, sans-serif" font-size="44" font-weight="900" text-anchor="middle">#1 KING</text>
+  <text x="420" y="392" fill="#422006" font-family="monospace" font-size="24" font-weight="700" text-anchor="middle">14,820 mass</text>
+
+  <!-- Escort split cell -->
+  <circle cx="670" cy="455" r="72" fill="url(#gold-cell)" stroke="#fef08a" stroke-width="5" opacity="0.92"/>
+  <text x="670" y="462" fill="#0f172a" font-family="monospace" font-size="18" font-weight="800" text-anchor="middle">2,900</text>
+
+  <!-- Leaderboard HUD -->
+  <rect x="820" y="100" width="320" height="390" rx="18" fill="#0f172a" fill-opacity="0.92" stroke="#334155" stroke-width="2"/>
+  <text x="980" y="148" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="24" font-weight="800" text-anchor="middle">Leaderboard</text>
+  <line x1="850" y1="168" x2="1110" y2="168" stroke="#1e293b" stroke-width="2"/>
+
+  <rect x="844" y="186" width="272" height="44" rx="10" fill="#eab308" fill-opacity="0.2" stroke="#eab308" stroke-width="1.5"/>
+  <text x="862" y="214" fill="#fde047" font-family="monospace" font-size="19" font-weight="800">1. SplitLab_Pro</text>
+
+  <text x="862" y="266" fill="#cbd5e1" font-family="monospace" font-size="18">2. VirusSniper</text>
+  <text x="862" y="312" fill="#94a3b8" font-family="monospace" font-size="18">3. PopSplit99</text>
+  <text x="862" y="358" fill="#94a3b8" font-family="monospace" font-size="18">4. CellHunter</text>
+  <text x="862" y="404" fill="#64748b" font-family="monospace" font-size="18">5. SoloGrinder</text>
+  <text x="862" y="450" fill="#64748b" font-family="monospace" font-size="18">6. MassDecay</text>
+
+  <rect x="44" y="40" width="375" height="44" rx="22" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="68" cy="62" r="7" fill="#eab308"/>
+  <text x="88" y="68" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="17" font-weight="700">STRATEGY • CLIMB TO #1 &amp; HOLD</text>
+</svg>

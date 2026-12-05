@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-labelledby="tmr dmr">
+  <title id="tmr">Agar.io Mass Absorption and Split-Kill Ratio Diagram</title>
+  <desc id="dmr">Three panels showing 1.1x overlap (cannot eat), 1.25x direct absorption, and 2.55x clean split-kill threshold.</desc>
+  <rect width="900" height="340" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Panel 1: 1.1x Cannot Eat -->
+  <rect x="24" y="24" width="268" height="292" rx="12" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="158" y="58" fill="#f87171" font-family="system-ui, sans-serif" font-size="17" font-weight="800" text-anchor="middle">1.10× — CANNOT EAT</text>
+  <circle cx="132" cy="172" r="52" fill="#0284c7" stroke="#7dd3fc" stroke-width="3"/>
+  <circle cx="186" cy="172" r="47" fill="#475569" stroke="#94a3b8" stroke-width="3" opacity="0.85"/>
+  <text x="132" y="177" fill="#fff" font-family="monospace" font-size="15" font-weight="700" text-anchor="middle">220</text>
+  <text x="186" y="177" fill="#fff" font-family="monospace" font-size="15" font-weight="700" text-anchor="middle">200</text>
+  <text x="158" y="272" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">Cells only overlap.</text>
+  <text x="158" y="294" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">Need ≥ 25% more mass.</text>
+
+  <!-- Panel 2: 1.25x Direct Eat -->
+  <rect x="316" y="24" width="268" height="292" rx="12" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="450" y="58" fill="#4ade80" font-family="system-ui, sans-serif" font-size="17" font-weight="800" text-anchor="middle">1.25× — DIRECT EAT</text>
+  <circle cx="425" cy="172" r="58" fill="#0284c7" stroke="#7dd3fc" stroke-width="3"/>
+  <circle cx="496" cy="172" r="40" fill="#22c55e" stroke="#86efac" stroke-width="3"/>
+  <text x="425" y="177" fill="#fff" font-family="monospace" font-size="15" font-weight="700" text-anchor="middle">250+</text>
+  <text x="496" y="177" fill="#fff" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle">200</text>
+  <text x="450" y="272" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">Cover target's center</text>
+  <text x="450" y="294" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">to absorb cleanly.</text>
+
+  <!-- Panel 3: 2.55x Split-Kill -->
+  <rect x="608" y="24" width="268" height="292" rx="12" fill="#111827" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="742" y="58" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="17" font-weight="800" text-anchor="middle">2.55× — SPLIT-KILL</text>
+  <circle cx="672" cy="172" r="44" fill="#0284c7" stroke="#7dd3fc" stroke-width="3"/>
+  <circle cx="752" cy="172" r="44" fill="#0284c7" stroke="#7dd3fc" stroke-width="3"/>
+  <circle cx="826" cy="172" r="32" fill="#f59e0b" stroke="#fde68a" stroke-width="3"/>
+  <text x="672" y="177" fill="#fff" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">255</text>
+  <text x="752" y="177" fill="#fff" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle">255</text>
+  <text x="826" y="177" fill="#1e293b" font-family="monospace" font-size="13" font-weight="800" text-anchor="middle">200</text>
+  <text x="742" y="272" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14" text-anchor="middle">510 mass splits into 2×255</text>
+  <text x="742" y="294" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="14" font-weight="700" text-anchor="middle">Front half eats 200 instantly.</text>
+</svg>

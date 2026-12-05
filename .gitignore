@@ -1,0 +1,9 @@
+# Local secrets & generation scripts (never commit)
+.env
+.env.*
+*.key
+scripts/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

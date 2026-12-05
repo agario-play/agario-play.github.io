@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t-mod d-mod">
+  <title id="t-mod">Agar.io Game Modes Comparison Illustration</title>
+  <desc id="d-mod">Four-panel visual comparing FFA, Teams, Experimental, and Party modes in Agar.io.</desc>
+  <defs>
+    <pattern id="grid-m" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#0b1120"/>
+  <rect width="1200" height="630" fill="url(#grid-m)"/>
+
+  <!-- 4 Cards -->
+  <!-- FFA -->
+  <rect x="52" y="115" width="256" height="440" rx="20" fill="#111827" stroke="#38bdf8" stroke-width="2.5"/>
+  <circle cx="180" cy="255" r="56" fill="#0284c7" stroke="#7dd3fc" stroke-width="4"/>
+  <circle cx="122" cy="340" r="24" fill="#f43f5e" stroke="#fda4af" stroke-width="3"/>
+  <circle cx="242" cy="345" r="20" fill="#a855f7" stroke="#d8b4fe" stroke-width="3"/>
+  <text x="180" y="168" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="24" font-weight="800" text-anchor="middle">FFA</text>
+  <text x="180" y="440" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Solo Survival</text>
+  <text x="180" y="472" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">Strict Anti-Team</text>
+  <text x="180" y="498" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">Classic Pacing</text>
+
+  <!-- TEAMS -->
+  <rect x="332" y="115" width="256" height="440" rx="20" fill="#111827" stroke="#ef4444" stroke-width="2.5"/>
+  <circle cx="425" cy="250" r="42" fill="#ef4444" stroke="#fca5a5" stroke-width="4"/>
+  <circle cx="500" cy="275" r="36" fill="#22c55e" stroke="#86efac" stroke-width="4"/>
+  <circle cx="450" cy="335" r="38" fill="#3b82f6" stroke="#93c5fd" stroke-width="4"/>
+  <text x="460" y="168" fill="#f87171" font-family="system-ui, sans-serif" font-size="24" font-weight="800" text-anchor="middle">TEAMS</text>
+  <text x="460" y="440" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Red vs Green vs Blue</text>
+  <text x="460" y="472" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">Color Pie Domination</text>
+  <text x="460" y="498" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">No Friendly Fire</text>
+
+  <!-- EXPERIMENTAL -->
+  <rect x="612" y="115" width="256" height="440" rx="20" fill="#111827" stroke="#f97316" stroke-width="2.5"/>
+  <circle cx="740" cy="275" r="62" fill="#c2410c" stroke="#fdba74" stroke-width="5" stroke-dasharray="10 6"/>
+  <text x="740" y="281" fill="#ffedd5" font-family="monospace" font-size="15" font-weight="800" text-anchor="middle">MOTHER</text>
+  <circle cx="670" cy="215" r="7" fill="#facc15"/>
+  <circle cx="810" cy="220" r="7" fill="#34d399"/>
+  <circle cx="815" cy="335" r="7" fill="#38bdf8"/>
+  <circle cx="665" cy="330" r="7" fill="#f472b6"/>
+  <text x="740" y="168" fill="#fb923c" font-family="system-ui, sans-serif" font-size="22" font-weight="800" text-anchor="middle">EXPERIMENTAL</text>
+  <text x="740" y="440" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Mother Cells</text>
+  <text x="740" y="472" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">Pushable Viruses</text>
+  <text x="740" y="498" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">Fast Mid-Game</text>
+
+  <!-- PARTY -->
+  <rect x="892" y="115" width="256" height="440" rx="20" fill="#111827" stroke="#c084fc" stroke-width="2.5"/>
+  <circle cx="980" cy="260" r="44" fill="#9333ea" stroke="#e9d5ff" stroke-width="4"/>
+  <circle cx="1065" cy="310" r="44" fill="#ec4899" stroke="#fbcfe8" stroke-width="4"/>
+  <path d="M 1018 282 L 1030 290" stroke="#fde047" stroke-width="5" stroke-dasharray="4 4"/>
+  <text x="1020" y="168" fill="#d8b4fe" font-family="system-ui, sans-serif" font-size="24" font-weight="800" text-anchor="middle">PARTY</text>
+  <text x="1020" y="440" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Duo Split-Running</text>
+  <text x="1020" y="472" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">Zero Anti-Team</text>
+  <text x="1020" y="498" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">Lobby Invite Links</text>
+
+  <rect x="44" y="40" width="350" height="44" rx="22" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="68" cy="62" r="7" fill="#c084fc"/>
+  <text x="88" y="68" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="17" font-weight="700">GAME MODES • FULL BREAKDOWN</text>
+</svg>

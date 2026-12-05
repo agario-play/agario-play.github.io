@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agario-play.github.io/sitemap.xml

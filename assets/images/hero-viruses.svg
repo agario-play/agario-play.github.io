@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t-vir d-vir">
+  <title id="t-vir">Agar.io Virus Farming and Self-Feeding Illustration</title>
+  <desc id="d-vir">A cell shooting 7 W-mass pellets into a green virus to launch a new virus, alongside a 16-cell virus farming cluster.</desc>
+  <defs>
+    <pattern id="grid-v" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="v-purple" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#7e22ce"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0b1120"/>
+  <rect width="1200" height="630" fill="url(#grid-v)"/>
+
+  <!-- Shooter cell -->
+  <circle cx="220" cy="340" r="82" fill="url(#v-purple)" stroke="#e9d5ff" stroke-width="5"/>
+  <text x="220" y="335" fill="#fff" font-family="system-ui, sans-serif" font-size="22" font-weight="800" text-anchor="middle">SHOOTER</text>
+  <text x="220" y="364" fill="#f3e8ff" font-family="monospace" font-size="18" text-anchor="middle">7× W KEY</text>
+
+  <!-- 7 W Pellets stream -->
+  <circle cx="335" cy="340" r="11" fill="#c084fc" stroke="#f3e8ff" stroke-width="2"/>
+  <circle cx="372" cy="340" r="11" fill="#c084fc" stroke="#f3e8ff" stroke-width="2"/>
+  <circle cx="409" cy="340" r="11" fill="#c084fc" stroke="#f3e8ff" stroke-width="2"/>
+  <circle cx="446" cy="340" r="11" fill="#c084fc" stroke="#f3e8ff" stroke-width="2"/>
+  <circle cx="483" cy="340" r="11" fill="#c084fc" stroke="#f3e8ff" stroke-width="2"/>
+  <circle cx="520" cy="340" r="11" fill="#c084fc" stroke="#f3e8ff" stroke-width="2"/>
+  <circle cx="557" cy="340" r="11" fill="#c084fc" stroke="#f3e8ff" stroke-width="2"/>
+
+  <!-- Target Virus -->
+  <g transform="translate(650, 340)">
+    <polygon points="0,-72 15,-57 35,-64 42,-42 64,-35 57,-15 72,0 57,15 64,35 42,42 35,64 15,57 0,72 -15,57 -35,64 -42,42 -64,35 -57,15 -72,0 -57,-15 -64,-35 -42,-42 -35,-64 -15,-57" fill="#22c55e" stroke="#86efac" stroke-width="5"/>
+    <text x="0" y="7" fill="#052e16" font-family="monospace" font-size="18" font-weight="900" text-anchor="middle">100</text>
+  </g>
+
+  <!-- Launch arrow -->
+  <line x1="740" y1="340" x2="880" y2="340" stroke="#4ade80" stroke-width="6" stroke-dasharray="12 8"/>
+  <polygon points="895,340 870,325 870,355" fill="#4ade80"/>
+
+  <!-- Spawned Virus -->
+  <g transform="translate(990, 340)">
+    <polygon points="0,-60 12,-48 29,-54 35,-35 54,-29 48,-12 60,0 48,12 54,29 35,35 29,54 12,48 0,60 -12,48 -29,54 -35,35 -54,29 -48,12 -60,0 -48,-12 -54,-29 -35,-35 -29,-54 -12,-48" fill="#16a34a" stroke="#bbf7d0" stroke-width="4" opacity="0.9"/>
+    <text x="0" y="6" fill="#ecfdf5" font-family="monospace" font-size="15" font-weight="800" text-anchor="middle">SHOT!</text>
+  </g>
+
+  <rect x="44" y="40" width="405" height="44" rx="22" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="68" cy="62" r="7" fill="#22c55e"/>
+  <text x="88" y="68" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="17" font-weight="700">TACTICS • VIRUSES &amp; ANTI-TEAM</text>
+</svg>
