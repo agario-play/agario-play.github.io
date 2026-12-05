@@ -153,7 +153,168 @@ main {
 
 /* Hero Banner */
 .hero {
-  padding: 4rem 0 2.5rem;
+  padding: 3.25rem 0 1.35rem;
+}
+
+/* Play CTA Banner */
+.play-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.35rem 1.85rem;
+  margin: 0 0 1.75rem;
+  border-radius: 16px;
+  background:
+    radial-gradient(circle at 88% 50%, rgba(52, 211, 153, 0.22), transparent 45%),
+    radial-gradient(circle at 12% 50%, rgba(56, 189, 248, 0.2), transparent 48%),
+    linear-gradient(135deg, #0c192c 0%, #0f172a 55%, #0b1f1c 100%);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  box-shadow: 0 12px 34px rgba(2, 132, 199, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  color: var(--text-bright);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.play-banner:hover {
+  transform: translateY(-2px);
+  border-color: #34d399;
+  box-shadow: 0 18px 42px rgba(52, 211, 153, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  color: var(--text-bright);
+}
+
+.play-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  min-width: 0;
+}
+
+.play-banner-icon {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #0ea5e9, #10b981);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 24px rgba(16, 185, 129, 0.45);
+}
+
+.play-banner-icon svg {
+  width: 26px;
+  height: 26px;
+  fill: #05131f;
+}
+
+.play-banner-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.play-live-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #34d399;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 10px #34d399;
+  animation: pulse-dot 1.8s infinite;
+}
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(1.25); }
+}
+
+.play-banner-title {
+  font-size: 1.22rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: #f8fafc;
+  line-height: 1.25;
+}
+
+.play-banner-sub {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.play-banner-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.45rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38bdf8, #34d399);
+  color: #05131f;
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+  box-shadow: 0 8px 22px rgba(52, 211, 153, 0.35);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.play-banner:hover .play-banner-btn {
+  transform: scale(1.04);
+  box-shadow: 0 10px 28px rgba(52, 211, 153, 0.5);
+}
+
+/* Sidebar Mini Play CTA */
+.sidebar-play-cta {
+  display: block;
+  margin-top: 1rem;
+  padding: 1rem 1.1rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.16), rgba(16, 185, 129, 0.16));
+  border: 1px solid rgba(52, 211, 153, 0.4);
+  color: var(--text-bright);
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.sidebar-play-cta:hover {
+  transform: translateY(-2px);
+  border-color: #34d399;
+  color: var(--text-bright);
+}
+
+.sidebar-play-cta strong {
+  display: block;
+  font-size: 0.95rem;
+  margin: 0.3rem 0 0.25rem;
+}
+
+.sidebar-play-cta p {
+  margin: 0 0 0.7rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.sidebar-play-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.9rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38bdf8, #34d399);
+  color: #05131f;
+  font-weight: 800;
+  font-size: 0.82rem;
 }
 
 .hero-box {
@@ -701,6 +862,16 @@ main {
 @media (max-width: 680px) {
   .hero-box {
     padding: 1.85rem 1.4rem;
+  }
+  .play-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1.25rem 1.3rem;
+    gap: 1rem;
+  }
+  .play-banner-btn {
+    width: 100%;
+    justify-content: center;
   }
   .prose {
     padding: 1.4rem 1.25rem;
